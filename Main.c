@@ -1,6 +1,4 @@
 #include <stdio.h>
-//HOLAAAAA
-
 
 float calcPromedioFinal(int nu);
 float calcACD();
