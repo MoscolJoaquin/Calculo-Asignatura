@@ -1,0 +1,1 @@
+Exercise: Write a program that determines whether a positive integer n is a perfect number. A perfect number is an integer that is equal to the sum of its positive divisors less than itself. Example: 6 = 1 + 2 + 3.
